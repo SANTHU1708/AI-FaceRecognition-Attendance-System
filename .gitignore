@@ -1,0 +1,5 @@
+*.dat
+*.whl
+attendance*.csv
+__pycache__/
+*.pyc
